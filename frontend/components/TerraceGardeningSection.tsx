@@ -14,7 +14,7 @@ const TerraceGardeningSection = () => {
         <div className="bg-white rounded-[40px] overflow-hidden flex flex-col lg:flex-row items-center shadow-2xl">
           <div className="lg:w-1/2 h-[400px] lg:h-[600px] w-full">
             <img 
-              src="/images/gardening.png" 
+              src="/images/gardening_new.png" 
               alt="Terrace Gardening" 
               className="w-full h-full object-cover"
             />

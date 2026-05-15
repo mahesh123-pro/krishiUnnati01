@@ -6,13 +6,13 @@ const collections = [
   {
     title: "Rice & Grains",
     desc: "Heirloom varieties of rice, hand-harvested and sun-dried for purity.",
-    image: "/images/rice.png",
+    image: "/images/rice_new.png",
     link: "/shop/rice",
   },
   {
     title: "Traditional Spices",
     desc: "Whole spices stone-ground to preserve essential oils and aroma.",
-    image: "/images/spices.png",
+    image: "/images/spices_new.png",
     link: "/shop/spices",
   },
   {
