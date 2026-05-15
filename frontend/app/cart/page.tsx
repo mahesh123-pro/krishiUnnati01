@@ -55,7 +55,7 @@ export default function CartPage() {
             <div className="flex flex-col gap-6">
               <Link href="/" className="flex flex-col group w-fit">
                 <Image 
-                  src="/images/logo.jpg" 
+                  src="/images/krishiunnati.png" 
                   alt="Krishi Unnati Logo" 
                   width={180} 
                   height={60} 

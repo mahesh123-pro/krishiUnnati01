@@ -40,7 +40,7 @@ export default function AdminDashboard() {
       <aside className="w-72 bg-primary text-beige p-8 flex flex-col shrink-0">
         <div className="flex items-center gap-3 mb-12">
           <Image 
-            src="/images/logo.jpg" 
+            src="/images/krishiunnati.png" 
             alt="Krishi Unnati Logo" 
             width={120} 
             height={40} 

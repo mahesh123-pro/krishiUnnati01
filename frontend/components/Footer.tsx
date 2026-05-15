@@ -13,7 +13,7 @@ const Footer = () => {
           <div className="flex flex-col gap-8">
             <Link href="/" className="flex flex-col group">
               <Image 
-                src="/images/logo.jpg" 
+                src="/images/krishiunnati.png" 
                 alt="Krishi Unnati Logo" 
                 width={150} 
                 height={50} 

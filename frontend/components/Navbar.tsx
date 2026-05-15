@@ -180,7 +180,7 @@ const Navbar = () => {
             {/* Logo Section - Centered */}
             <Link href="/" className="flex flex-col items-center group lg:absolute lg:left-1/2 lg:-translate-x-1/2">
               <Image 
-                src="/images/logo.jpg" 
+                src="/images/krishiunnati.png" 
                 alt="Krishi Unnati Logo" 
                 width={180} 
                 height={60} 
