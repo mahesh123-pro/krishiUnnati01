@@ -7,7 +7,7 @@ const HeroSection = () => {
       {/* Background Image with Parallax-like effect */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat scale-105 transition-transform duration-[20s] hover:scale-100"
-        style={{ backgroundImage: "url('/images/hero.png')" }}
+        style={{ backgroundImage: "url('/images/hero_new.png')" }}
       >
         <div className="absolute inset-0 bg-gradient-to-r from-primary/70 via-primary/30 to-transparent" />
         <div className="absolute inset-0 bg-black/10" />
