@@ -6,19 +6,19 @@ const testimonials = [
     name: "Priya Sharma",
     role: "Regular Customer",
     content: "The quality of rice and millets from KrishiUnnati is unmatched. You can actually taste the difference. It feels like getting food directly from my village.",
-    avatar: "https://i.pravatar.cc/150?u=priya"
+    avatar: "/images/avatar1.png"
   },
   {
     name: "Dr. Arvind Rao",
     role: "Health Enthusiast",
     content: "As a doctor, I'm very picky about organic claims. KrishiUnnati's transparency and quality of their cold-pressed oils and spices have made me a loyal customer.",
-    avatar: "https://i.pravatar.cc/150?u=arvind"
+    avatar: "/images/avatar2.png"
   },
   {
     name: "Meera Reddy",
     role: "Gardening Client",
     content: "They helped me set up my terrace garden 6 months ago. Now I harvest my own tomatoes and chilies! Their guidance is truly expert and very helpful.",
-    avatar: "https://i.pravatar.cc/150?u=meera"
+    avatar: "/images/avatar3.png"
   }
 ];
 
