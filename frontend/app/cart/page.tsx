@@ -4,8 +4,9 @@ import React, { useState } from 'react';
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import AnnouncementBar from "@/components/AnnouncementBar";
-import { ShoppingBag, ArrowRight, Trash2, Minus, Plus, ShieldCheck, Leaf, ArrowLeft } from 'lucide-react';
+import { ShoppingBag, ArrowRight, Trash2, Minus, Plus, ShieldCheck, ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function CartPage() {
   const [items, setItems] = useState([
@@ -53,15 +54,13 @@ export default function CartPage() {
             {/* Logo & Navigation Back */}
             <div className="flex flex-col gap-6">
               <Link href="/" className="flex flex-col group w-fit">
-                <div className="flex items-center gap-2.5">
-                  <Leaf className="text-accent group-hover:rotate-[15deg] transition-transform duration-700 ease-out" size={28} />
-                  <span className="text-3xl lg:text-4xl font-heading text-primary tracking-tighter leading-none">
-                    Krishi<span className="text-accent italic">Unnati</span>
-                  </span>
-                </div>
-                <span className="text-[8.5px] font-body font-bold text-earth/40 uppercase tracking-[0.5em] mt-2 ml-1">
-                  Tradition of Purity
-                </span>
+                <Image 
+                  src="/images/logo.jpg" 
+                  alt="Krishi Unnati Logo" 
+                  width={180} 
+                  height={60} 
+                  className="h-12 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
+                />
               </Link>
               
               <Link href="/shop" className="flex items-center gap-2 text-primary/40 font-bold text-[10px] uppercase tracking-[0.2em] hover:text-accent transition-colors w-fit">

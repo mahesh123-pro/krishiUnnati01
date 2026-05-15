@@ -1,6 +1,7 @@
 "use client";
 
 import React from 'react';
+import Image from 'next/image';
 import { 
   LayoutDashboard, 
   Package, 
@@ -38,8 +39,14 @@ export default function AdminDashboard() {
       {/* Sidebar */}
       <aside className="w-72 bg-primary text-beige p-8 flex flex-col shrink-0">
         <div className="flex items-center gap-3 mb-12">
-          <div className="w-10 h-10 bg-accent rounded-xl flex items-center justify-center font-bold text-primary text-xl">K</div>
-          <span className="text-xl font-bold tracking-tight">Krishi<span className="text-accent">Admin</span></span>
+          <Image 
+            src="/images/logo.jpg" 
+            alt="Krishi Unnati Logo" 
+            width={120} 
+            height={40} 
+            className="h-8 w-auto object-contain brightness-0 invert"
+          />
+          <span className="text-lg font-bold tracking-tight text-accent">Admin</span>
         </div>
 
         <nav className="flex-grow space-y-2">

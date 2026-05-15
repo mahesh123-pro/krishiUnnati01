@@ -8,7 +8,7 @@ const mockProducts = [
     price: 245,
     category: "Rice",
     rating: 5,
-    image: "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&q=80&w=800"
+    image: "/images/black_rice.png"
   },
   {
     id: "2",
@@ -16,7 +16,7 @@ const mockProducts = [
     price: 180,
     category: "Spices",
     rating: 4,
-    image: "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?auto=format&fit=crop&q=80&w=800"
+    image: "/images/turmeric.png"
   },
   {
     id: "3",
@@ -24,7 +24,7 @@ const mockProducts = [
     price: 850,
     category: "Groceries",
     rating: 5,
-    image: "https://images.unsplash.com/photo-1589927986089-35812388d1f4?auto=format&fit=crop&q=80&w=800"
+    image: "/images/ghee.png"
   },
   {
     id: "4",
@@ -32,7 +32,7 @@ const mockProducts = [
     price: 120,
     category: "Millets",
     rating: 4,
-    image: "https://images.unsplash.com/photo-1590401567362-9e99c3620857?auto=format&fit=crop&q=80&w=800"
+    image: "/images/millet.png"
   }
 ];
 

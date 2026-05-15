@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
-import { Leaf, Phone, Mail, MapPin, Instagram, Twitter } from 'lucide-react';
+import Image from 'next/image';
+import { Phone, Mail, MapPin, Instagram, Twitter } from 'lucide-react';
 
 const Footer = () => {
   return (
@@ -11,15 +12,13 @@ const Footer = () => {
           {/* Brand Section */}
           <div className="flex flex-col gap-8">
             <Link href="/" className="flex flex-col group">
-              <div className="flex items-center gap-2">
-                <Leaf className="text-accent" size={24} />
-                <span className="text-3xl font-heading tracking-tight text-white">
-                  Krishi<span className="text-accent italic">Unnati</span>
-                </span>
-              </div>
-              <span className="text-[9px] font-body font-bold text-beige/40 uppercase tracking-[0.4em] mt-2">
-                Tradition of Purity
-              </span>
+              <Image 
+                src="/images/logo.jpg" 
+                alt="Krishi Unnati Logo" 
+                width={150} 
+                height={50} 
+                className="h-10 w-auto object-contain brightness-0 invert"
+              />
             </Link>
             <p className="text-beige/60 text-sm leading-relaxed font-body max-w-xs">
               Honoring the timeless traditions of Indian farming, we bring you the finest organic harvests, nurtured with care and delivered with integrity.

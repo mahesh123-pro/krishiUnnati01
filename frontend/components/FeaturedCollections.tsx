@@ -18,13 +18,13 @@ const collections = [
   {
     title: "Hand-pounded Oils",
     desc: "Cold-pressed oils extracted using traditional wooden ghani methods.",
-    image: "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&q=80&w=800",
+    image: "/images/oils.png",
     link: "/shop/oils",
   },
   {
     title: "Natural Groceries",
     desc: "Everyday essentials from pulses to sweeteners, all 100% organic.",
-    image: "https://images.unsplash.com/photo-1590401567362-9e99c3620857?auto=format&fit=crop&q=80&w=800",
+    image: "/images/groceries.png",
     link: "/shop/groceries",
   }
 ];

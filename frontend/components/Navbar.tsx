@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Search, ShoppingCart, User, Menu, X, Leaf, Heart, ChevronDown, PhoneCall, ArrowRight } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
@@ -178,23 +179,13 @@ const Navbar = () => {
 
             {/* Logo Section - Centered */}
             <Link href="/" className="flex flex-col items-center group lg:absolute lg:left-1/2 lg:-translate-x-1/2">
-              <div className="flex items-center gap-3">
-                <div className="relative">
-                  <Leaf className="text-accent group-hover:rotate-[15deg] transition-transform duration-1000 ease-out" size={28} />
-                  <div className="absolute inset-0 bg-accent/20 blur-xl rounded-full scale-0 group-hover:scale-150 transition-transform duration-1000" />
-                </div>
-                <span className="text-3xl lg:text-4xl font-heading text-primary tracking-tighter leading-none">
-                  Krishi<span className="text-accent italic font-light">Unnati</span>
-                </span>
-              </div>
-              <div className="overflow-hidden mt-1.5 h-3 flex items-center">
-                <span className="text-[8.5px] font-body font-bold text-earth/40 uppercase tracking-[0.5em] translate-y-0 group-hover:-translate-y-full transition-transform duration-500">
-                  Tradition of Purity
-                </span>
-                <span className="text-[8.5px] font-body font-bold text-accent uppercase tracking-[0.5em] absolute translate-y-full group-hover:translate-y-0 transition-transform duration-500">
-                  Organic Excellence
-                </span>
-              </div>
+              <Image 
+                src="/images/logo.jpg" 
+                alt="Krishi Unnati Logo" 
+                width={180} 
+                height={60} 
+                className="h-12 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
+              />
             </Link>
 
             {/* Icons Right */}
