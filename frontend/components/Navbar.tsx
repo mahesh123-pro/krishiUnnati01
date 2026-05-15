@@ -106,7 +106,7 @@ const Navbar = () => {
       <nav className={cn(
         "sticky top-0 left-0 right-0 z-60 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]",
         isScrolled 
-          ? "bg-white/90 backdrop-blur-2xl py-3 shadow-premium border-b border-primary/5" 
+          ? "bg-white/80 backdrop-blur-3xl py-4 shadow-[0_8px_30px_rgb(0,0,0,0.06)] border-b border-primary/5" 
           : "bg-cream py-8"
       )}>
         <div className="container mx-auto px-6 lg:px-12">
@@ -119,12 +119,12 @@ const Navbar = () => {
                 onMouseEnter={() => setIsCategoriesOpen(true)}
                 onMouseLeave={() => setIsCategoriesOpen(false)}
               >
-                <button className="flex items-center gap-2 hover:text-accent transition-all duration-500 group">
-                  <span className="relative">
+                <button className="flex items-center gap-2 hover:text-accent transition-all duration-500 group py-2">
+                  <span className="relative overflow-hidden pb-1">
                     Collections
-                    <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-accent group-hover:w-full transition-all duration-500" />
+                    <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-accent -translate-x-[101%] group-hover:translate-x-0 transition-transform duration-500 ease-out" />
                   </span>
-                  <ChevronDown size={10} className={cn("transition-transform duration-500", isCategoriesOpen && "rotate-180 text-accent")} />
+                  <ChevronDown size={12} className={cn("transition-transform duration-500", isCategoriesOpen && "rotate-180 text-accent")} />
                 </button>
                 
                 {/* Categories Dropdown */}
@@ -159,22 +159,26 @@ const Navbar = () => {
                 </div>
               </div>
               
-              <Link href="/our-farm" className="hover:text-accent transition-all duration-500 group relative">
-                <span>Story</span>
-                <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-accent group-hover:w-full transition-all duration-500" />
+              <Link href="/our-farm" className="hover:text-accent transition-all duration-500 group relative py-2">
+                <span className="relative overflow-hidden pb-1">
+                  Story
+                  <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-accent -translate-x-[101%] group-hover:translate-x-0 transition-transform duration-500 ease-out" />
+                </span>
               </Link>
-              <Link href="/bulk-orders" className="hover:text-accent transition-all duration-500 group relative">
-                <span>Bespoke Gifting</span>
-                <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-accent group-hover:w-full transition-all duration-500" />
+              <Link href="/bulk-orders" className="hover:text-accent transition-all duration-500 group relative py-2">
+                <span className="relative overflow-hidden pb-1">
+                  Bespoke Gifting
+                  <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-accent -translate-x-[101%] group-hover:translate-x-0 transition-transform duration-500 ease-out" />
+                </span>
               </Link>
             </div>
 
             {/* Mobile Menu Toggle */}
             <button 
-              className="lg:hidden text-primary p-2.5 hover:bg-beige/50 rounded-full transition-colors"
+              className="lg:hidden text-primary p-3 bg-white/50 border border-primary/10 hover:bg-beige/80 rounded-full transition-colors backdrop-blur-sm shadow-sm"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
             >
-              {isMenuOpen ? <X size={24} strokeWidth={1.5} /> : <Menu size={24} strokeWidth={1.5} />}
+              {isMenuOpen ? <X size={20} strokeWidth={2} /> : <Menu size={20} strokeWidth={2} />}
             </button>
 
             {/* Logo Section - Centered */}
@@ -203,11 +207,11 @@ const Navbar = () => {
               </Link>
               
               <Link href="/cart" className="relative ml-2 flex items-center group">
-                <div className="flex items-center gap-3 pl-5 pr-2 py-2 bg-primary/5 rounded-full border border-primary/5 group-hover:bg-primary group-hover:border-primary transition-all duration-500">
-                  <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-primary/60 group-hover:text-white/60 transition-colors hidden lg:block">Boutique</span>
-                  <div className="relative bg-white group-hover:bg-accent w-9 h-9 flex items-center justify-center rounded-full shadow-soft group-hover:shadow-premium transition-all duration-500">
-                    <ShoppingCart size={16} className="text-primary group-hover:text-white group-hover:scale-110 transition-all duration-500" />
-                    <span className="absolute -top-1 -right-1 bg-accent group-hover:bg-white group-hover:text-accent text-white text-[8px] font-bold w-4 h-4 flex items-center justify-center rounded-full border-2 border-white group-hover:border-accent transition-all duration-500">
+                <div className="flex items-center gap-3 pl-6 pr-2 py-2 bg-white/60 backdrop-blur-md rounded-full border border-primary/10 group-hover:bg-primary group-hover:border-primary transition-all duration-500 shadow-sm">
+                  <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-primary/80 group-hover:text-white/80 transition-colors hidden lg:block">Boutique</span>
+                  <div className="relative bg-white group-hover:bg-accent w-10 h-10 flex items-center justify-center rounded-full shadow-soft group-hover:shadow-[0_0_20px_rgba(224,168,46,0.4)] transition-all duration-500">
+                    <ShoppingCart size={18} className="text-primary group-hover:text-white group-hover:scale-110 transition-all duration-500" />
+                    <span className="absolute -top-1 -right-1 bg-accent group-hover:bg-white group-hover:text-accent text-white text-[9px] font-bold w-4 h-4 flex items-center justify-center rounded-full border-2 border-white group-hover:border-accent transition-all duration-500">
                       0
                     </span>
                   </div>
