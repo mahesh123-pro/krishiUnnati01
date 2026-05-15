@@ -182,9 +182,9 @@ const Navbar = () => {
               <Image 
                 src="/images/krishiunnati.png" 
                 alt="Krishi Unnati Logo" 
-                width={180} 
-                height={60} 
-                className="h-12 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
+                width={240} 
+                height={80} 
+                className="h-16 lg:h-20 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
               />
             </Link>
 

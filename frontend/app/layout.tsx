@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 };
 
 import StoreLayoutWrapper from "@/components/StoreLayoutWrapper";
+import Preloader from "@/components/Preloader";
 
 export default function RootLayout({
   children,
@@ -30,6 +31,7 @@ export default function RootLayout({
       className={`${headingFont.variable} ${bodyFont.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-body selection:bg-accent/30 selection:text-white">
+        <Preloader />
         <StoreLayoutWrapper>{children}</StoreLayoutWrapper>
       </body>
     </html>

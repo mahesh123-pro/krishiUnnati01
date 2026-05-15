@@ -42,9 +42,9 @@ export default function AdminDashboard() {
           <Image 
             src="/images/krishiunnati.png" 
             alt="Krishi Unnati Logo" 
-            width={120} 
-            height={40} 
-            className="h-8 w-auto object-contain brightness-0 invert"
+            width={180} 
+            height={60} 
+            className="h-12 w-auto object-contain brightness-0 invert"
           />
           <span className="text-lg font-bold tracking-tight text-accent">Admin</span>
         </div>
