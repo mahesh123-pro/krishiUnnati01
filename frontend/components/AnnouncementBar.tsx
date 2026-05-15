@@ -27,24 +27,24 @@ const AnnouncementBar = () => {
   }, []);
 
   return (
-    <div className="bg-primary text-beige py-2 px-4 overflow-hidden border-b border-white/5 relative z-[100]">
-      <div className="container mx-auto flex justify-center items-center h-6">
+    <div className="bg-primary text-beige py-2.5 px-4 overflow-hidden border-b border-white/10 relative z-[100] shadow-[0_4px_20px_rgba(0,0,0,0.2)]">
+      <div className="container mx-auto flex justify-center items-center h-5">
         <div 
           className={cn(
-            "flex items-center gap-4 transition-all duration-700 ease-in-out",
-            isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-2"
+            "flex items-center gap-3 transition-all duration-500 ease-out",
+            isVisible ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-4"
           )}
         >
-          <Sparkles size={10} className="text-accent animate-pulse" />
+          <Sparkles size={12} className="text-accent/90" />
           <div className="flex items-center gap-3">
-            <span className="text-[8px] font-body font-bold uppercase tracking-[0.4em] text-accent/80 border-r border-white/10 pr-3 leading-none">
+            <span className="text-[9px] font-body font-bold uppercase tracking-[0.3em] text-accent border-r border-white/20 pr-3 leading-none">
               {messages[index].label}
             </span>
-            <span className="text-[9px] lg:text-[10px] font-body font-medium uppercase tracking-[0.25em] opacity-90 whitespace-nowrap">
+            <span className="text-[9px] lg:text-[10px] font-body font-bold uppercase tracking-[0.2em] text-white/90 whitespace-nowrap">
               {messages[index].text}
             </span>
           </div>
-          <Sparkles size={10} className="text-accent animate-pulse" />
+          <Sparkles size={12} className="text-accent/90" />
         </div>
       </div>
       

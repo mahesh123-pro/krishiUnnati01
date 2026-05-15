@@ -18,7 +18,7 @@ export default function Home() {
       {/* Story Snippet Section */}
       <section className="py-32 bg-primary relative overflow-hidden">
         <div className="absolute top-0 right-0 w-1/3 h-full opacity-10 pointer-events-none">
-          <img src="/images/process_new.png" className="w-full h-full object-cover grayscale" alt="Farm backdrop" />
+          <img src="/images/process.png" className="w-full h-full object-cover grayscale" alt="Farm backdrop" />
         </div>
         <div className="container mx-auto px-4 lg:px-12 relative z-10">
           <div className="max-w-4xl">
